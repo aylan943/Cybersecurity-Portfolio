@@ -1,6 +1,6 @@
 # 🔐 Cybersecurity Portfolio — Aylan HANIFI
 
-Ingénieur Réseaux & Cybersécurité (Bac+5, Polytech Paris-Saclay + Politecnico di Milano) — certifié eJPT.  
+Ingénieur Réseaux & Cybersécurité (Bac+5, Polytech Paris-Saclay) — certifié eJPT.  
 Disponible immédiatement — Paris · [LinkedIn](https://linkedin.com/in/aylan-hanifi) · aylan.hanifi9@gmail.com
 
 ---
