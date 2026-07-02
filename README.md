@@ -1,27 +1,39 @@
+🔐 Cybersecurity Portfolio — Aylan HANIFI
 
-#  Cybersecurity Portfolio — Aylan HANIFI
+Ingénieur Réseaux & Cybersécurité (Bac+5, Polytech Paris-Saclay) — certifié eJPT.
 
-## Projet — Audit GRC Cloud Azure
+Disponible immédiatement — Paris · LinkedIn · aylan.hanifi9@gmail.com
 
-**Type :** Projet personnel — Évaluation des risques cloud  
-**Outils :** Microsoft Azure, NIST CSF 2.0, CIS Controls v8, ISO 27001, ANSSI
 
-### Contexte
-Simulation d'un audit GRC sur un compte de stockage Azure 
-volontairement mal configuré, reproduisant les erreurs les plus 
-courantes rencontrées en entreprise.
+Projets
 
-### Ce qui a été réalisé
-- Identification de 5 actifs critiques et 5 vulnérabilités
-- Quantification des risques par méthode Probabilité × Impact
-- 3 risques CRITIQUES (score 20/25) identifiés
-- Mapping de 8 contrôles aux frameworks NIST CSF, CIS Controls, 
-  ISO 27001 et recommandations ANSSI
-- Rédaction d'un rapport GRC complet avec plan de remédiation priorisé
+01 · Audit GRC — Compte de stockage Azure
 
-### Compétences démontrées
-`GRC` `Azure` `NIST CSF` `CIS Controls` `ISO 27001` `ANSSI` 
-`EBIOS RM` `Analyse de risques` `Cloud Security`
+Mots-clés : GRC Azure NIST CSF ISO 27001 ANSSI Analyse de risques
 
-### 📄 Rapport
-[Télécharger le rapport GRC (PDF)](./Rapport_GRC_Azure.pdf)
+Évaluation complète des risques sur un environnement Azure intentionnellement mal configuré, reproduisant les erreurs les plus courantes rencontrées en entreprise.
+
+
+5 vulnérabilités identifiées (accès anonyme blob, clés sans rotation, réseau ouvert, logs désactivés)
+3 risques CRITIQUES (score 20/25) — registre des risques Probabilité × Impact
+Mapping de 8 contrôles aux frameworks NIST CSF 2.0, CIS Controls v8, ISO 27001:2022 et ANSSI
+Rapport GRC complet avec plan de remédiation priorisé R1–R5
+
+
+📄 Voir le rapport
+
+
+02 · Lab Active Directory — Infrastructure IAM virtualisée
+
+Mots-clés : Active Directory Windows Server 2022 VMware IAM SOC Event IDs
+
+Déploiement complet d'une infrastructure Active Directory sous VMware Workstation, simulant un environnement d'entreprise réel.
+
+
+Contrôleur de domaine (forêt starter.local), jonction poste client WKS-CLIENT01
+Création d'OU et provisionnement de 3 comptes utilisateurs (marie.dupont, thomas.bernard, sophie.laurent)
+Analyse des Event IDs de sécurité (4624, 4625, 4720, 4732, 4741) et corrélation SOC
+Export des logs .evtx pour intégration SIEM
+
+
+📄 Voir le rapport
