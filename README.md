@@ -53,7 +53,7 @@ Application des 5 ateliers de la méthode EBIOS Risk Manager (ANSSI) à Fibralys
 
 | Certification | Organisme | Année |
 |---|---|---|
-| Certified in Cybersecurity (CC) | ISC2 | — |
+| Certified in Cybersecurity (CC) | ISC2 | 2026 |
 | eLearnSecurity Junior Penetration Tester (eJPT) | INE Security | 2025 |
 | Google Cybersecurity Professional Certificate V2 | Coursera | 2025 |
 | MOOC SecNumAcadémie | ANSSI | 2023 |
