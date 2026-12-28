@@ -35,19 +35,17 @@ Déploiement complet d'une infrastructure Active Directory sous VMware Workstati
 
 ---
 
-### 03 · Analyse de logs Linux & investigation SOC — Splunk
-**Mots-clés :** `SOC` `Splunk` `Python` `SIEM` `MITRE ATT&CK` `Log Analysis`
+### 03 · Analyse de risques EBIOS RM — Opérateur de fibre optique
+**Mots-clés :** `GRC` `EBIOS RM` `ANSSI` `Analyse de risques` `MITRE ATT&CK` `RGPD`
 
-> 🔄 Projet en cours de finalisation
+Application des 5 ateliers de la méthode EBIOS Risk Manager (ANSSI) à Fibralys, un opérateur de fibre fictif.
 
-Investigation complète d'incidents de sécurité sur un dataset de logs Linux réels (LogHub — 2000+ lignes).
+- 5 valeurs métier et 5 événements redoutés cotés en gravité (G1 à G4)
+- 3 scénarios stratégiques et opérationnels : ransomware, hacktivisme, vol de données clients
+- Cotation des parties prenantes de l'écosystème et mapping MITRE ATT&CK
+- Plan de traitement de 15 mesures priorisées, avec évaluation du risque résiduel
 
-- Analyse manuelle : identification de force brute SSH, scan d'utilisateurs, ciblage root
-- Script Python automatisant la détection d'anomalies avec export CSV
-- Ingestion dans Splunk Enterprise : recherches SPL, visualisations, top IPs sources
-- Mapping MITRE ATT&CK : T1110 (Brute Force), T1078 (Valid Accounts)
-
-📄 Rapport à venir
+📄 [Voir le rapport](./03-EBIOS-RM/Analyse_EBIOS_RM.pdf)
 
 ---
 
